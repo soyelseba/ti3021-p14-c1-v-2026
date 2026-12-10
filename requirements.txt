@@ -1,2 +1,7 @@
 oracledb
 python-dotenv
+
+requests
+argon2-cffi
+
+flet[all]
